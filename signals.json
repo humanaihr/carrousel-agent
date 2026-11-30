@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T01:18:09.167Z",
-  "total": 4,
+  "generated_at": "2026-11-30T18:55:12.995Z",
+  "total": 6,
   "signals": [
     {
       "id": "rss_RMOpcGVuZGFuY2Vz",
@@ -14,6 +14,44 @@
       "relevance_score": 35,
       "keywords_matched": [
         "souveraineté numérique"
+      ],
+      "icp_match": [
+        "DSI",
+        "Transformation",
+        "SI"
+      ]
+    },
+    {
+      "id": "rss_Rm9ybWVyIGzigJnD",
+      "company": "Informatique News",
+      "signal_type": "publication",
+      "signal_title": "Former l’équipe informatique à assembler l’IA, plus seulement à s’en servir",
+      "signal_detail": "Les métiers demandent désormais à la DSI de brancher des agents sur leurs logiciels, et les offres d’emploi montrent que les compétences recherchées ont changé de nature en un an. Le plan de formation",
+      "source": "Informatique News",
+      "source_url": "https://www.informatiquenews.fr/competences-informatiques-former-equipe-assembler-ia-252018",
+      "date": "2026-11-30",
+      "relevance_score": 35,
+      "keywords_matched": [
+        "DSI"
+      ],
+      "icp_match": [
+        "DSI",
+        "Transformation",
+        "SI"
+      ]
+    },
+    {
+      "id": "rss_ROKAmUFXUyDDoCBT",
+      "company": "AWS à SA",
+      "signal_type": "publication",
+      "signal_title": "D’AWS à SAP, le nouveau MCP se déploie. Cloudflare montre ce qu’il change",
+      "signal_detail": "MCP promet de brancher plusieurs assistants IA aux mêmes logiciels d’entreprise. Mais les premières mises en production ont révélé une difficulté : chaque session restait rattachée au serveur qui l’av",
+      "source": "Informatique News",
+      "source_url": "https://www.informatiquenews.fr/cloudflare-mcp-revision-28-juillet-2026-252007",
+      "date": "2026-11-30",
+      "relevance_score": 35,
+      "keywords_matched": [
+        "DSI"
       ],
       "icp_match": [
         "DSI",
@@ -41,18 +79,16 @@
       ]
     },
     {
-      "id": "rss_QXZlYyBDbGF1ZGUs",
-      "company": "Informatique News",
+      "id": "rss_RXVyb3BlIDogMSA1",
+      "company": "Silicon.fr",
       "signal_type": "publication",
-      "signal_title": "Avec Claude, Anthropic transforme chaque utilisateur en créateur de logiciels Ma",
-      "signal_detail": "Pourquoi chercher un logiciel répondant à ses besoins quand on peut demander à une IA de le créer sur mesure ? Anthropic franchit une nouvelle étape dans la démocratisation du développement logiciel e",
-      "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/artefacts-claude-applications-bureau-mac-windows-251959",
-      "date": "2026-11-26",
-      "relevance_score": 35,
-      "keywords_matched": [
-        "DSI"
-      ],
+      "signal_title": "Europe : 1 570 milliards $ de dépenses IT en 2027",
+      "signal_detail": "L’Europe devrait dépenser 1 570 milliards $ en IT en 2027, portée par l’IA. Parallèlement, la souveraineté technologique devient une exigence opérationnelle\nThe post Europe : 1 570 milliards $ de dépe",
+      "source": "Silicon.fr",
+      "source_url": "https://www.silicon.fr/business-1367/europe-1-570-milliards-de-depenses-it-en-2027-230729",
+      "date": "2026-11-30",
+      "relevance_score": 20,
+      "keywords_matched": [],
       "icp_match": [
         "DSI",
         "Transformation",
@@ -60,14 +96,14 @@
       ]
     },
     {
-      "id": "rss_UsOpbXkgTWFuZG9u",
+      "id": "rss_SUEgYWdlbnRpcXVl",
       "company": "Informatique News",
       "signal_type": "publication",
-      "signal_title": "Rémy Mandon (Red Hat France) : « La souveraineté ou l’autonomie stratégique, ça ",
-      "signal_detail": "Deux tiers des clients français réclament davantage de souveraineté, mais très peu savent réellement migrer une charge critique. Comment Red Hat, éditeur américain filiale d'IBM, répond-il à cette exi",
+      "signal_title": "IA agentique : pourquoi SAS ne veut pas confier toutes nos décisions aux LLM",
+      "signal_detail": "À l'heure où les éditeurs multiplient les annonces autour de leurs agents IA, SAS défend une autre approche. Pour ses clients, notamment dans la banque et l'assurance, comprendre une demande, prendre ",
       "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/red-hat-openshift-5-sortie-vmware-251983",
-      "date": "2026-11-27",
+      "source_url": "https://www.informatiquenews.fr/ia-agentique-sas-llm-decision-252003",
+      "date": "2026-11-30",
       "relevance_score": 20,
       "keywords_matched": [],
       "icp_match": [
