@@ -1,26 +1,7 @@
 {
-  "generated_at": "2026-12-01T04:35:33.406Z",
-  "total": 6,
+  "generated_at": "2026-12-02T01:56:08.360Z",
+  "total": 3,
   "signals": [
-    {
-      "id": "rss_RMOpcGVuZGFuY2Vz",
-      "company": "Silicon.fr",
-      "signal_type": "publication",
-      "signal_title": "Dépendances cyber : la souveraineté s’invite dans les stratégies, pas encore dan",
-      "signal_detail": "Une étude du CESIN et du Campus Cyber révèle un décalage : la souveraineté numérique est largement affichée comme un axe stratégique mais la dépendance aux fournisseurs est peu mesurée.\nThe post Dépen",
-      "source": "Silicon.fr",
-      "source_url": "https://www.silicon.fr/cybersecurite-1371/dependances-cyber-la-souverainete-sinvite-dans-les-strategies-pas-encore-dans-les-outils-230666",
-      "date": "2026-11-25",
-      "relevance_score": 35,
-      "keywords_matched": [
-        "souveraineté numérique"
-      ],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
     {
       "id": "rss_Rm9ybWVyIGzigJnD",
       "company": "Informatique News",
@@ -60,25 +41,6 @@
       ]
     },
     {
-      "id": "rss_Q3J5cHRvZ3JhcGhp",
-      "company": "Informatique News",
-      "signal_type": "publication",
-      "signal_title": "Cryptographie post-quantique : l’Europe a un plan pour éviter une crise mondiale",
-      "signal_detail": "Et si, pour une fois, nous prenions de vitesse une menace informatique ? Avec son Quantum Act, présenté le 25 novembre, la Commission européenne entend organiser la migration vers une cryptographie ca",
-      "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/quantum-act-cryptographie-post-quantique-europe-251996",
-      "date": "2026-11-27",
-      "relevance_score": 35,
-      "keywords_matched": [
-        "DSI"
-      ],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
-    {
       "id": "rss_RXVyb3BlIDogMSA1",
       "company": "Silicon.fr",
       "signal_type": "publication",
@@ -86,23 +48,6 @@
       "signal_detail": "L’Europe devrait dépenser 1 570 milliards $ en IT en 2027, portée par l’IA. Parallèlement, la souveraineté technologique devient une exigence opérationnelle\nThe post Europe : 1 570 milliards $ de dépe",
       "source": "Silicon.fr",
       "source_url": "https://www.silicon.fr/business-1367/europe-1-570-milliards-de-depenses-it-en-2027-230729",
-      "date": "2026-11-30",
-      "relevance_score": 20,
-      "keywords_matched": [],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
-    {
-      "id": "rss_SUEgYWdlbnRpcXVl",
-      "company": "Informatique News",
-      "signal_type": "publication",
-      "signal_title": "IA agentique : pourquoi SAS ne veut pas confier toutes nos décisions aux LLM",
-      "signal_detail": "À l'heure où les éditeurs multiplient les annonces autour de leurs agents IA, SAS défend une autre approche. Pour ses clients, notamment dans la banque et l'assurance, comprendre une demande, prendre ",
-      "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/ia-agentique-sas-llm-decision-252003",
       "date": "2026-11-30",
       "relevance_score": 20,
       "keywords_matched": [],
