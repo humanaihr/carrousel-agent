@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-02T05:19:59.905Z",
+  "generated_at": "2026-12-02T12:21:48.596Z",
   "total": 3,
   "signals": [
     {
-      "id": "rss_Rm9ybWVyIGzigJnD",
+      "id": "rss_U2VjTnVtQ2xvdWQg",
       "company": "Informatique News",
       "signal_type": "publication",
-      "signal_title": "Former l’équipe informatique à assembler l’IA, plus seulement à s’en servir",
-      "signal_detail": "Les métiers demandent désormais à la DSI de brancher des agents sur leurs logiciels, et les offres d’emploi montrent que les compétences recherchées ont changé de nature en un an. Le plan de formation",
+      "signal_title": "SecNumCloud 3.2 : Free Pro peut-il faire baisser le prix de la souveraineté numé",
+      "signal_detail": "Avec la qualification SecNumCloud 3.2 de son offre de cloud privé, Free Pro entend appliquer au cloud de confiance la recette qui a fait le succès de Free dans les télécoms : rendre accessible au plus",
       "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/competences-informatiques-former-equipe-assembler-ia-252018",
-      "date": "2026-11-30",
-      "relevance_score": 35,
+      "source_url": "https://www.informatiquenews.fr/secnumcloud-3-2-free-pro-cloud-prive-252061",
+      "date": "2026-12-02",
+      "relevance_score": 45,
       "keywords_matched": [
-        "DSI"
+        "souveraineté numérique"
       ],
       "icp_match": [
         "DSI",
@@ -22,18 +22,16 @@
       ]
     },
     {
-      "id": "rss_ROKAmUFXUyDDoCBT",
-      "company": "AWS à SA",
+      "id": "rss_TGEgc291dmVyYWlu",
+      "company": "Informatique News",
       "signal_type": "publication",
-      "signal_title": "D’AWS à SAP, le nouveau MCP se déploie. Cloudflare montre ce qu’il change",
-      "signal_detail": "MCP promet de brancher plusieurs assistants IA aux mêmes logiciels d’entreprise. Mais les premières mises en production ont révélé une difficulté : chaque session restait rattachée au serveur qui l’av",
+      "signal_title": "La souveraineté du cloud devient un niveau d’assurance auditable et révocable",
+      "signal_detail": "Avec le rapport d'étape sur le Cloud and AI Development Act soumis aux ministres européens le 1er décembre 2026, le Conseil de l'UE transforme la souveraineté du cloud en niveaux d'assurance reconnus,",
       "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/cloudflare-mcp-revision-28-juillet-2026-252007",
-      "date": "2026-11-30",
-      "relevance_score": 35,
-      "keywords_matched": [
-        "DSI"
-      ],
+      "source_url": "https://www.informatiquenews.fr/ai-development-act-souverainete-cloud-assurance-252070",
+      "date": "2026-12-02",
+      "relevance_score": 30,
+      "keywords_matched": [],
       "icp_match": [
         "DSI",
         "Transformation",
