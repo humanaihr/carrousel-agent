@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-03T09:45:36.089Z",
-  "total": 3,
+  "generated_at": "2026-12-03T16:25:34.976Z",
+  "total": 5,
   "signals": [
+    {
+      "id": "rss_Q2/Du3RzLCBzb3V2",
+      "company": "Silicon.fr",
+      "signal_type": "publication",
+      "signal_title": "Coûts, souveraineté, infrastructures : les nouveaux arbitrages des DSI en 2027",
+      "signal_detail": "{ Tribune Expert } - Rentabilité des projets d’IA, dépendance aux fournisseurs technologiques et tensions sur l’approvisionnement en composants : les marges de manœuvre des DSI seront mises à l’épreuv",
+      "source": "Silicon.fr",
+      "source_url": "https://www.silicon.fr/business-1367/couts-souverainete-infrastructures-les-nouveaux-arbitrages-des-dsi-en-2027-230843",
+      "date": "2026-12-03",
+      "relevance_score": 55,
+      "keywords_matched": [
+        "DSI"
+      ],
+      "icp_match": [
+        "DSI",
+        "Transformation",
+        "SI"
+      ]
+    },
     {
       "id": "rss_U2VjTnVtQ2xvdWQg",
       "company": "Informatique News",
@@ -14,6 +33,25 @@
       "relevance_score": 45,
       "keywords_matched": [
         "souveraineté numérique"
+      ],
+      "icp_match": [
+        "DSI",
+        "Transformation",
+        "SI"
+      ]
+    },
+    {
+      "id": "rss_UsOoZ2xlbWVudCBD",
+      "company": "Silicon.fr",
+      "signal_type": "publication",
+      "signal_title": "Règlement CADA : ce qui alerte les associations de DSI européennes",
+      "signal_detail": "Le Cigref et trois homologues appellent l'UE à modifier quantité de dispositions inscrites dans la proposition de règlement CADA.\nThe post Règlement CADA : ce qui alerte les associations de DSI europé",
+      "source": "Silicon.fr",
+      "source_url": "https://www.silicon.fr/cloud-1370/cada-associations-dsi-230832",
+      "date": "2026-12-03",
+      "relevance_score": 35,
+      "keywords_matched": [
+        "DSI"
       ],
       "icp_match": [
         "DSI",
