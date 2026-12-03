@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T06:52:16.916Z",
-  "total": 4,
+  "generated_at": "2026-12-03T09:45:36.089Z",
+  "total": 3,
   "signals": [
     {
       "id": "rss_U2VjTnVtQ2xvdWQg",
@@ -48,23 +48,6 @@
       "source_url": "https://www.informatiquenews.fr/ai-development-act-souverainete-cloud-assurance-252070",
       "date": "2026-12-02",
       "relevance_score": 30,
-      "keywords_matched": [],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
-    {
-      "id": "rss_RXVyb3BlIDogMSA1",
-      "company": "Silicon.fr",
-      "signal_type": "publication",
-      "signal_title": "Europe : 1 570 milliards $ de dépenses IT en 2027",
-      "signal_detail": "L’Europe devrait dépenser 1 570 milliards $ en IT en 2027, portée par l’IA. Parallèlement, la souveraineté technologique devient une exigence opérationnelle\nThe post Europe : 1 570 milliards $ de dépe",
-      "source": "Silicon.fr",
-      "source_url": "https://www.silicon.fr/business-1367/europe-1-570-milliards-de-depenses-it-en-2027-230729",
-      "date": "2026-11-30",
-      "relevance_score": 20,
       "keywords_matched": [],
       "icp_match": [
         "DSI",
