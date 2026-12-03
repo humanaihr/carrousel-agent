@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T12:21:48.596Z",
-  "total": 3,
+  "generated_at": "2026-12-03T06:52:16.916Z",
+  "total": 4,
   "signals": [
     {
       "id": "rss_U2VjTnVtQ2xvdWQg",
@@ -15,6 +15,23 @@
       "keywords_matched": [
         "souveraineté numérique"
       ],
+      "icp_match": [
+        "DSI",
+        "Transformation",
+        "SI"
+      ]
+    },
+    {
+      "id": "rss_SUEgc291dmVyYWlu",
+      "company": "Silicon.fr",
+      "signal_type": "publication",
+      "signal_title": "IA souveraine : Accenture et ChapsVision visent le secteur public",
+      "signal_detail": "Accenture va former des équipes à Argonos, la plateforme de ChapsVision. Objectif : permettre aux administrations, à la défense et aux banques d'appliquer l'IA à leurs données, sur site ou dans un clo",
+      "source": "Silicon.fr",
+      "source_url": "https://www.silicon.fr/business-1367/ia-souveraine-accenture-et-chapsvision-visent-le-secteur-230796",
+      "date": "2026-12-02",
+      "relevance_score": 30,
+      "keywords_matched": [],
       "icp_match": [
         "DSI",
         "Transformation",
