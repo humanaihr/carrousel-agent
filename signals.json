@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T16:25:34.976Z",
-  "total": 5,
+  "generated_at": "2026-12-04T07:04:54.886Z",
+  "total": 6,
   "signals": [
     {
       "id": "rss_Q2/Du3RzLCBzb3V2",
@@ -48,6 +48,25 @@
       "signal_detail": "Le Cigref et trois homologues appellent l'UE à modifier quantité de dispositions inscrites dans la proposition de règlement CADA.\nThe post Règlement CADA : ce qui alerte les associations de DSI europé",
       "source": "Silicon.fr",
       "source_url": "https://www.silicon.fr/cloud-1370/cada-associations-dsi-230832",
+      "date": "2026-12-03",
+      "relevance_score": 35,
+      "keywords_matched": [
+        "DSI"
+      ],
+      "icp_match": [
+        "DSI",
+        "Transformation",
+        "SI"
+      ]
+    },
+    {
+      "id": "rss_QWxlcnRlIE5TQeKA",
+      "company": "Alerte NSA",
+      "signal_type": "publication",
+      "signal_title": "Alerte NSA : et si l’IA cassait notre cryptographie avant l’ordinateur quantique",
+      "signal_detail": "Pourquoi la NSA demande-t-elle soudainement d’accélérer la migration vers la cryptographie post-quantique ? Des découvertes réalisées par OpenAI et Anthropic, dont la nature reste confidentielle, frag",
+      "source": "Informatique News",
+      "source_url": "https://www.informatiquenews.fr/anthropic-cryptographie-nsa-migration-post-quantique-252113",
       "date": "2026-12-03",
       "relevance_score": 35,
       "keywords_matched": [
