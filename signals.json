@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T07:04:54.886Z",
-  "total": 6,
+  "generated_at": "2026-12-04T16:36:57.970Z",
+  "total": 5,
   "signals": [
     {
       "id": "rss_Q2/Du3RzLCBzb3V2",
@@ -14,25 +14,6 @@
       "relevance_score": 55,
       "keywords_matched": [
         "DSI"
-      ],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
-    {
-      "id": "rss_U2VjTnVtQ2xvdWQg",
-      "company": "Informatique News",
-      "signal_type": "publication",
-      "signal_title": "SecNumCloud 3.2 : Free Pro peut-il faire baisser le prix de la souveraineté numé",
-      "signal_detail": "Avec la qualification SecNumCloud 3.2 de son offre de cloud privé, Free Pro entend appliquer au cloud de confiance la recette qui a fait le succès de Free dans les télécoms : rendre accessible au plus",
-      "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/secnumcloud-3-2-free-pro-cloud-prive-252061",
-      "date": "2026-12-02",
-      "relevance_score": 45,
-      "keywords_matched": [
-        "souveraineté numérique"
       ],
       "icp_match": [
         "DSI",
@@ -79,13 +60,13 @@
       ]
     },
     {
-      "id": "rss_SUEgc291dmVyYWlu",
-      "company": "Silicon.fr",
+      "id": "rss_TGEgc291dmVyYWlu",
+      "company": "Informatique News",
       "signal_type": "publication",
-      "signal_title": "IA souveraine : Accenture et ChapsVision visent le secteur public",
-      "signal_detail": "Accenture va former des équipes à Argonos, la plateforme de ChapsVision. Objectif : permettre aux administrations, à la défense et aux banques d'appliquer l'IA à leurs données, sur site ou dans un clo",
-      "source": "Silicon.fr",
-      "source_url": "https://www.silicon.fr/business-1367/ia-souveraine-accenture-et-chapsvision-visent-le-secteur-230796",
+      "signal_title": "La souveraineté du cloud devient un niveau d’assurance auditable et révocable",
+      "signal_detail": "Avec le rapport d'étape sur le Cloud and AI Development Act soumis aux ministres européens le 1er décembre 2026, le Conseil de l'UE transforme la souveraineté du cloud en niveaux d'assurance reconnus,",
+      "source": "Informatique News",
+      "source_url": "https://www.informatiquenews.fr/ai-development-act-souverainete-cloud-assurance-252070",
       "date": "2026-12-02",
       "relevance_score": 30,
       "keywords_matched": [],
@@ -96,15 +77,15 @@
       ]
     },
     {
-      "id": "rss_TGEgc291dmVyYWlu",
-      "company": "Informatique News",
+      "id": "rss_Q3liZXJzw6ljdXJp",
+      "company": "Silicon.fr",
       "signal_type": "publication",
-      "signal_title": "La souveraineté du cloud devient un niveau d’assurance auditable et révocable",
-      "signal_detail": "Avec le rapport d'étape sur le Cloud and AI Development Act soumis aux ministres européens le 1er décembre 2026, le Conseil de l'UE transforme la souveraineté du cloud en niveaux d'assurance reconnus,",
-      "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/ai-development-act-souverainete-cloud-assurance-252070",
-      "date": "2026-12-02",
-      "relevance_score": 30,
+      "signal_title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
+      "signal_detail": "L'État précise l'usage de 200 millions € supplémentaires issus de France 2030. L'IA appliquée à la cyberdéfense en capte 130 millions, avec en ligne de mire une offre souveraine déployée dans les admi",
+      "source": "Silicon.fr",
+      "source_url": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-letat-mise-200-millions-sur-lia-et-la-filiere-230893",
+      "date": "2026-12-04",
+      "relevance_score": 20,
       "keywords_matched": [],
       "icp_match": [
         "DSI",
