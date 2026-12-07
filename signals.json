@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T21:54:47.120Z",
-  "total": 5,
+  "generated_at": "2026-12-07T18:58:34.605Z",
+  "total": 4,
   "signals": [
     {
       "id": "rss_Q2/Du3RzLCBzb3V2",
@@ -22,17 +22,17 @@
       ]
     },
     {
-      "id": "rss_UsOoZ2xlbWVudCBD",
-      "company": "Silicon.fr",
+      "id": "rss_SUHigK86IE91dHNj",
+      "company": "Informatique News",
       "signal_type": "publication",
-      "signal_title": "Règlement CADA : ce qui alerte les associations de DSI européennes",
-      "signal_detail": "Le Cigref et trois homologues appellent l'UE à modifier quantité de dispositions inscrites dans la proposition de règlement CADA.\nThe post Règlement CADA : ce qui alerte les associations de DSI europé",
-      "source": "Silicon.fr",
-      "source_url": "https://www.silicon.fr/cloud-1370/cada-associations-dsi-230832",
-      "date": "2026-12-03",
+      "signal_title": "IA : Outscale, ou l’art de donner quatre vies à un GPU",
+      "signal_detail": "Alors que les fournisseurs de puissance de calcul engagent des milliards dans des infrastructures rapidement dépassées sur le plan technologique, Outscale défend une autre équation économique. Rencont",
+      "source": "Informatique News",
+      "source_url": "https://www.informatiquenews.fr/outscale-dassault-quatre-vies-gpu-ia-252125",
+      "date": "2026-12-07",
       "relevance_score": 35,
       "keywords_matched": [
-        "DSI"
+        "souveraineté numérique"
       ],
       "icp_match": [
         "DSI",
@@ -53,23 +53,6 @@
       "keywords_matched": [
         "DSI"
       ],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
-    {
-      "id": "rss_TGEgc291dmVyYWlu",
-      "company": "Informatique News",
-      "signal_type": "publication",
-      "signal_title": "La souveraineté du cloud devient un niveau d’assurance auditable et révocable",
-      "signal_detail": "Avec le rapport d'étape sur le Cloud and AI Development Act soumis aux ministres européens le 1er décembre 2026, le Conseil de l'UE transforme la souveraineté du cloud en niveaux d'assurance reconnus,",
-      "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/ai-development-act-souverainete-cloud-assurance-252070",
-      "date": "2026-12-02",
-      "relevance_score": 30,
-      "keywords_matched": [],
       "icp_match": [
         "DSI",
         "Transformation",
