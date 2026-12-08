@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-08T03:26:59.862Z",
-  "total": 4,
+  "generated_at": "2026-12-08T18:00:24.029Z",
+  "total": 3,
   "signals": [
     {
-      "id": "rss_Q2/Du3RzLCBzb3V2",
-      "company": "Silicon.fr",
+      "id": "rss_SW5mcmFzdHJ1Y3R1",
+      "company": "Informatique News",
       "signal_type": "publication",
-      "signal_title": "Coûts, souveraineté, infrastructures : les nouveaux arbitrages des DSI en 2027",
-      "signal_detail": "{ Tribune Expert } - Rentabilité des projets d’IA, dépendance aux fournisseurs technologiques et tensions sur l’approvisionnement en composants : les marges de manœuvre des DSI seront mises à l’épreuv",
-      "source": "Silicon.fr",
-      "source_url": "https://www.silicon.fr/business-1367/couts-souverainete-infrastructures-les-nouveaux-arbitrages-des-dsi-en-2027-230843",
-      "date": "2026-12-03",
-      "relevance_score": 55,
+      "signal_title": "Infrastructures IT : ces coûts imprévus qui menacent l’investissement dans l’IA",
+      "signal_detail": "Effet Joule sur l’innovation ? Bien décidées à investir pour leur transformation numérique et en particulier sur l’IA, les entreprises voient parallèlement s’envoler les coûts de leurs infrastructures",
+      "source": "Informatique News",
+      "source_url": "https://www.informatiquenews.fr/infrastructures-it-surcouts-ia-france-252118",
+      "date": "2026-12-08",
+      "relevance_score": 35,
       "keywords_matched": [
         "DSI"
       ],
@@ -33,25 +33,6 @@
       "relevance_score": 35,
       "keywords_matched": [
         "souveraineté numérique"
-      ],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
-    {
-      "id": "rss_QWxlcnRlIE5TQeKA",
-      "company": "Alerte NSA",
-      "signal_type": "publication",
-      "signal_title": "Alerte NSA : et si l’IA cassait notre cryptographie avant l’ordinateur quantique",
-      "signal_detail": "Pourquoi la NSA demande-t-elle soudainement d’accélérer la migration vers la cryptographie post-quantique ? Des découvertes réalisées par OpenAI et Anthropic, dont la nature reste confidentielle, frag",
-      "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/anthropic-cryptographie-nsa-migration-post-quantique-252113",
-      "date": "2026-12-03",
-      "relevance_score": 35,
-      "keywords_matched": [
-        "DSI"
       ],
       "icp_match": [
         "DSI",
