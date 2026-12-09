@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-09T00:36:48.988Z",
-  "total": 3,
+  "generated_at": "2026-12-09T20:29:42.926Z",
+  "total": 2,
   "signals": [
+    {
+      "id": "rss_QWdlbnRzIElBIGVu",
+      "company": "Informatique News",
+      "signal_type": "publication",
+      "signal_title": "Agents IA en entreprise : trouver le juste équilibre entre liberté et contrôle",
+      "signal_detail": "Donnez à 80 collaborateurs de quoi créer leurs propres agents IA. Quelques jours plus tard, ils en ont créé 800. C’est ce qu’a observé Nomios lors d’un test interne. Et si, demain, ces agents pouvaien",
+      "source": "Informatique News",
+      "source_url": "https://www.informatiquenews.fr/agents-ia-entreprise-liberte-controle-garde-fous-252189",
+      "date": "2026-12-09",
+      "relevance_score": 35,
+      "keywords_matched": [
+        "DSI"
+      ],
+      "icp_match": [
+        "DSI",
+        "Transformation",
+        "SI"
+      ]
+    },
     {
       "id": "rss_SW5mcmFzdHJ1Y3R1",
       "company": "Informatique News",
@@ -15,42 +34,6 @@
       "keywords_matched": [
         "DSI"
       ],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
-    {
-      "id": "rss_SUHigK86IE91dHNj",
-      "company": "Informatique News",
-      "signal_type": "publication",
-      "signal_title": "IA : Outscale, ou l’art de donner quatre vies à un GPU",
-      "signal_detail": "Alors que les fournisseurs de puissance de calcul engagent des milliards dans des infrastructures rapidement dépassées sur le plan technologique, Outscale défend une autre équation économique. Rencont",
-      "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/outscale-dassault-quatre-vies-gpu-ia-252125",
-      "date": "2026-12-07",
-      "relevance_score": 35,
-      "keywords_matched": [
-        "souveraineté numérique"
-      ],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
-    {
-      "id": "rss_Q3liZXJzw6ljdXJp",
-      "company": "Silicon.fr",
-      "signal_type": "publication",
-      "signal_title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
-      "signal_detail": "L'État précise l'usage de 200 millions € supplémentaires issus de France 2030. L'IA appliquée à la cyberdéfense en capte 130 millions, avec en ligne de mire une offre souveraine déployée dans les admi",
-      "source": "Silicon.fr",
-      "source_url": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-letat-mise-200-millions-sur-lia-et-la-filiere-230893",
-      "date": "2026-12-04",
-      "relevance_score": 20,
-      "keywords_matched": [],
       "icp_match": [
         "DSI",
         "Transformation",
