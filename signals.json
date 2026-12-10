@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-10T04:58:52.290Z",
+  "generated_at": "2026-12-10T22:19:02.577Z",
   "total": 2,
   "signals": [
     {
-      "id": "rss_QWdlbnRzIElBIGVu",
+      "id": "rss_TGEgbWlncmF0aW9u",
       "company": "Informatique News",
       "signal_type": "publication",
-      "signal_title": "Agents IA en entreprise : trouver le juste équilibre entre liberté et contrôle",
-      "signal_detail": "Donnez à 80 collaborateurs de quoi créer leurs propres agents IA. Quelques jours plus tard, ils en ont créé 800. C’est ce qu’a observé Nomios lors d’un test interne. Et si, demain, ces agents pouvaien",
+      "signal_title": "La migration post-quantique n’attend plus l’ordinateur quantique",
+      "signal_detail": "Avec leur déclaration commune du 5 décembre, Anthropic et OpenAI font de l'IA, et non plus du calcul quantique, le moteur de la sortie des algorithmes de chiffrement actuels. Les DSI doivent désormais",
       "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/agents-ia-entreprise-liberte-controle-garde-fous-252189",
-      "date": "2026-12-09",
+      "source_url": "https://www.informatiquenews.fr/chiffrement-post-quantique-migration-ia-anthropic-openai-252216",
+      "date": "2026-12-10",
       "relevance_score": 35,
       "keywords_matched": [
         "DSI"
@@ -22,14 +22,14 @@
       ]
     },
     {
-      "id": "rss_SW5mcmFzdHJ1Y3R1",
+      "id": "rss_QWdlbnRzIElBIGVu",
       "company": "Informatique News",
       "signal_type": "publication",
-      "signal_title": "Infrastructures IT : ces coûts imprévus qui menacent l’investissement dans l’IA",
-      "signal_detail": "Effet Joule sur l’innovation ? Bien décidées à investir pour leur transformation numérique et en particulier sur l’IA, les entreprises voient parallèlement s’envoler les coûts de leurs infrastructures",
+      "signal_title": "Agents IA en entreprise : trouver le juste équilibre entre liberté et contrôle",
+      "signal_detail": "Donnez à 80 collaborateurs de quoi créer leurs propres agents IA. Quelques jours plus tard, ils en ont créé 800. C’est ce qu’a observé Nomios lors d’un test interne. Et si, demain, ces agents pouvaien",
       "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/infrastructures-it-surcouts-ia-france-252118",
-      "date": "2026-12-08",
+      "source_url": "https://www.informatiquenews.fr/agents-ia-entreprise-liberte-controle-garde-fous-252189",
+      "date": "2026-12-09",
       "relevance_score": 35,
       "keywords_matched": [
         "DSI"
