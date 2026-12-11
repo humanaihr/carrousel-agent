@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-11T01:00:52.104Z",
+  "generated_at": "2026-12-11T07:02:40.699Z",
   "total": 2,
   "signals": [
     {
-      "id": "rss_TGEgbWlncmF0aW9u",
+      "id": "rss_S29kYWsgcmVzc3Vz",
       "company": "Informatique News",
       "signal_type": "publication",
-      "signal_title": "La migration post-quantique n’attend plus l’ordinateur quantique",
-      "signal_detail": "Avec leur déclaration commune du 5 décembre, Anthropic et OpenAI font de l'IA, et non plus du calcul quantique, le moteur de la sortie des algorithmes de chiffrement actuels. Les DSI doivent désormais",
+      "signal_title": "Kodak ressuscite le microfilm : et si les DSI apprenaient à stocker leurs donnée",
+      "signal_detail": "En reprenant la fabrication de microfilms, Kodak vient combler le vide laissé par Fujifilm et remet en lumière un problème que le cloud ne résout pas à lui seul : comment garantir l'accès aux informat",
       "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/chiffrement-post-quantique-migration-ia-anthropic-openai-252216",
-      "date": "2026-12-10",
+      "source_url": "https://www.informatiquenews.fr/kodak-microfilm-retour-2027-500-ans-253025",
+      "date": "2026-12-11",
       "relevance_score": 35,
       "keywords_matched": [
         "DSI"
@@ -22,14 +22,14 @@
       ]
     },
     {
-      "id": "rss_QWdlbnRzIElBIGVu",
+      "id": "rss_TGEgbWlncmF0aW9u",
       "company": "Informatique News",
       "signal_type": "publication",
-      "signal_title": "Agents IA en entreprise : trouver le juste équilibre entre liberté et contrôle",
-      "signal_detail": "Donnez à 80 collaborateurs de quoi créer leurs propres agents IA. Quelques jours plus tard, ils en ont créé 800. C’est ce qu’a observé Nomios lors d’un test interne. Et si, demain, ces agents pouvaien",
+      "signal_title": "La migration post-quantique n’attend plus l’ordinateur quantique",
+      "signal_detail": "Avec leur déclaration commune du 5 décembre, Anthropic et OpenAI font de l'IA, et non plus du calcul quantique, le moteur de la sortie des algorithmes de chiffrement actuels. Les DSI doivent désormais",
       "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/agents-ia-entreprise-liberte-controle-garde-fous-252189",
-      "date": "2026-12-09",
+      "source_url": "https://www.informatiquenews.fr/chiffrement-post-quantique-migration-ia-anthropic-openai-252216",
+      "date": "2026-12-10",
       "relevance_score": 35,
       "keywords_matched": [
         "DSI"
