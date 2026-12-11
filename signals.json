@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:02:40.699Z",
+  "generated_at": "2026-12-11T23:10:57.870Z",
   "total": 2,
   "signals": [
     {
@@ -22,18 +22,16 @@
       ]
     },
     {
-      "id": "rss_TGEgbWlncmF0aW9u",
+      "id": "rss_Sm9mZnJleSBDw6ls",
       "company": "Informatique News",
       "signal_type": "publication",
-      "signal_title": "La migration post-quantique n’attend plus l’ordinateur quantique",
-      "signal_detail": "Avec leur déclaration commune du 5 décembre, Anthropic et OpenAI font de l'IA, et non plus du calcul quantique, le moteur de la sortie des algorithmes de chiffrement actuels. Les DSI doivent désormais",
+      "signal_title": "Joffrey Célestin-Urbain (Campus Cyber) : « À force de vouloir faire du Human in ",
+      "signal_detail": "Inauguré en 2022 à La Défense, le Campus Cyber veut passer du statut de lieu totem à celui de plateforme de services pour l'écosystème et pour les entreprises assujetties à NIS2. Parcours PME, program",
       "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/chiffrement-post-quantique-migration-ia-anthropic-openai-252216",
-      "date": "2026-12-10",
-      "relevance_score": 35,
-      "keywords_matched": [
-        "DSI"
-      ],
+      "source_url": "https://www.informatiquenews.fr/joffrey-celestin-urbain-campus-cyber-campus-cyber-de-lieu-253015",
+      "date": "2026-12-11",
+      "relevance_score": 20,
+      "keywords_matched": [],
       "icp_match": [
         "DSI",
         "Transformation",
