@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-12T06:59:58.516Z",
+  "generated_at": "2026-12-15T01:16:59.320Z",
   "total": 2,
   "signals": [
     {
-      "id": "rss_S29kYWsgcmVzc3Vz",
+      "id": "rss_SGFybmFpcyBk4oCZ",
       "company": "Informatique News",
       "signal_type": "publication",
-      "signal_title": "Kodak ressuscite le microfilm : et si les DSI apprenaient à stocker leurs donnée",
-      "signal_detail": "En reprenant la fabrication de microfilms, Kodak vient combler le vide laissé par Fujifilm et remet en lumière un problème que le cloud ne résout pas à lui seul : comment garantir l'accès aux informat",
+      "signal_title": "Harnais d’IA : la nouvelle brique logicielle pour sécuriser et gouverner les age",
+      "signal_detail": "Derrière le terme de « harnais d’IA » (AI harness) émerge une nouvelle couche stratégique du système d’information. Bien plus qu’un framework agentique, cet environnement d’exécution et de contrôle do",
       "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/kodak-microfilm-retour-2027-500-ans-253025",
-      "date": "2026-12-11",
+      "source_url": "https://www.informatiquenews.fr/harnais-agent-ia-securiser-gouverner-agents-290056",
+      "date": "2026-12-14",
       "relevance_score": 35,
       "keywords_matched": [
         "DSI"
