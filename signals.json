@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T04:24:33.628Z",
-  "total": 2,
+  "generated_at": "2026-12-15T11:18:08.808Z",
+  "total": 1,
   "signals": [
     {
       "id": "rss_SGFybmFpcyBk4oCZ",
@@ -15,23 +15,6 @@
       "keywords_matched": [
         "DSI"
       ],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
-    {
-      "id": "rss_Sm9mZnJleSBDw6ls",
-      "company": "Informatique News",
-      "signal_type": "publication",
-      "signal_title": "Joffrey Célestin-Urbain (Campus Cyber) : « À force de vouloir faire du Human in ",
-      "signal_detail": "Inauguré en 2022 à La Défense, le Campus Cyber veut passer du statut de lieu totem à celui de plateforme de services pour l'écosystème et pour les entreprises assujetties à NIS2. Parcours PME, program",
-      "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/joffrey-celestin-urbain-campus-cyber-campus-cyber-de-lieu-253015",
-      "date": "2026-12-11",
-      "relevance_score": 20,
-      "keywords_matched": [],
       "icp_match": [
         "DSI",
         "Transformation",
