@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-16T23:55:27.723Z",
+  "generated_at": "2026-12-17T12:46:08.785Z",
   "total": 3,
   "signals": [
+    {
+      "id": "rss_QXZlYyBPdXRzY2Fs",
+      "company": "Informatique News",
+      "signal_type": "publication",
+      "signal_title": "Avec Outscale, AWS met la souveraineté française dans son panier",
+      "signal_detail": "À partir du premier trimestre 2027, les clients d’AWS pourront souscrire aux services qualifiés SecNumCloud d’Outscale depuis la place de marché du géant américain. Derrière cet accord commercial se d",
+      "source": "Informatique News",
+      "source_url": "https://www.informatiquenews.fr/secnumcloud-outscale-aws-marketplace-2027-304160",
+      "date": "2026-12-17",
+      "relevance_score": 35,
+      "keywords_matched": [
+        "souveraineté numérique"
+      ],
+      "icp_match": [
+        "DSI",
+        "Transformation",
+        "SI"
+      ]
+    },
     {
       "id": "rss_WGF2aWVyIFZhc3F1",
       "company": "Informatique News",
@@ -14,25 +33,6 @@
       "relevance_score": 35,
       "keywords_matched": [
         "souveraineté numérique"
-      ],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
-    {
-      "id": "rss_SGFybmFpcyBk4oCZ",
-      "company": "Informatique News",
-      "signal_type": "publication",
-      "signal_title": "Harnais d’IA : la nouvelle brique logicielle pour sécuriser et gouverner les age",
-      "signal_detail": "Derrière le terme de « harnais d’IA » (AI harness) émerge une nouvelle couche stratégique du système d’information. Bien plus qu’un framework agentique, cet environnement d’exécution et de contrôle do",
-      "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/harnais-agent-ia-securiser-gouverner-agents-290056",
-      "date": "2026-12-14",
-      "relevance_score": 35,
-      "keywords_matched": [
-        "DSI"
       ],
       "icp_match": [
         "DSI",
