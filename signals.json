@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-17T14:50:06.539Z",
-  "total": 3,
+  "generated_at": "2026-12-17T18:54:42.884Z",
+  "total": 4,
   "signals": [
+    {
+      "id": "rss_VmliZSBjb2Rpbmfi",
+      "company": "Informatique News",
+      "signal_type": "publication",
+      "signal_title": "Vibe coding : les DSI savent-ils encore ce qu’ils font programmer ?",
+      "signal_detail": "Pendant des décennies, les entreprises ont accumulé des millions de lignes de code que plus personne ne comprend vraiment. Avec le vibe coding, elles pourraient désormais accumuler des milliers de déc",
+      "source": "Informatique News",
+      "source_url": "https://www.informatiquenews.fr/vibe-coding-dsi-dette-decisionnelle-ia-304163",
+      "date": "2026-12-17",
+      "relevance_score": 35,
+      "keywords_matched": [
+        "DSI"
+      ],
+      "icp_match": [
+        "DSI",
+        "Transformation",
+        "SI"
+      ]
+    },
     {
       "id": "rss_QXZlYyBPdXRzY2Fs",
       "company": "Informatique News",
