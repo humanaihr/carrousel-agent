@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:26:34.961Z",
+  "generated_at": "2026-12-18T12:25:06.443Z",
   "total": 4,
   "signals": [
     {
@@ -41,25 +41,6 @@
       ]
     },
     {
-      "id": "rss_WGF2aWVyIFZhc3F1",
-      "company": "Informatique News",
-      "signal_type": "publication",
-      "signal_title": "Xavier Vasques (IBM) : « Souveraineté numérique : la question, c’est de prouver ",
-      "signal_detail": "Avec son premier indice de souveraineté numérique, IBM remet au goût du jour quelques fondamentaux de l'informatique. Interrogé par InformatiqueNews, Xavier Vasques défend une culture de la preuve et ",
-      "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/souverainete-numerique-ibm-prouver-maitrise-si-300590",
-      "date": "2026-12-16",
-      "relevance_score": 35,
-      "keywords_matched": [
-        "souveraineté numérique"
-      ],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
-    {
       "id": "rss_VGhhbGVzIGxhbmNl",
       "company": "Silicon.fr",
       "signal_type": "publication",
@@ -69,6 +50,23 @@
       "source_url": "https://www.silicon.fr/cloud-1370/thales-lance-s3ns-en-allemagne-sur-la-technologie-google-231192",
       "date": "2026-12-16",
       "relevance_score": 30,
+      "keywords_matched": [],
+      "icp_match": [
+        "DSI",
+        "Transformation",
+        "SI"
+      ]
+    },
+    {
+      "id": "rss_Q2xvdWRmbGFyZSB2",
+      "company": "Silicon.fr",
+      "signal_type": "publication",
+      "signal_title": "Cloudflare va installer sa plateforme chez des clients « souverains »",
+      "signal_detail": "Cloudflare va permettre d'exécuter sa plateforme sur l'infrastructure de ses clients, qui pourront ainsi garder leurs données en local. L'offre reste réservée à une sélection d'entreprises et d'entité",
+      "source": "Silicon.fr",
+      "source_url": "https://www.silicon.fr/cloud-1370/cloudflare-everywhere-etend-workers-aux-datacenters-des-231251",
+      "date": "2026-12-18",
+      "relevance_score": 20,
       "keywords_matched": [],
       "icp_match": [
         "DSI",
