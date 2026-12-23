@@ -1,27 +1,7 @@
 {
-  "generated_at": "2026-12-22T21:20:51.475Z",
-  "total": 4,
+  "generated_at": "2026-12-23T13:30:05.747Z",
+  "total": 3,
   "signals": [
-    {
-      "id": "rss_SUEgYWdlbnRpcXVl",
-      "company": "Informatique News",
-      "signal_type": "publication",
-      "signal_title": "IA agentique : jusqu’où déléguer sans perdre la maîtrise de son SI ?",
-      "signal_detail": "À mesure que les agents IA gagnent en autonomie, les DSI doivent intégrer à leurs arbitrages un risque que leurs tableaux de bord ne montrent pas encore : celui de ne plus savoir faire elles-mêmes ce ",
-      "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/ia-en-entreprise-deleguer-agents-maitrise-si-309665",
-      "date": "2026-12-21",
-      "relevance_score": 50,
-      "keywords_matched": [
-        "système d'information",
-        "DSI"
-      ],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
     {
       "id": "rss_U291dmVyYWluZXTD",
       "company": "Informatique News",
