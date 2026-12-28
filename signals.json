@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-25T21:13:44.665Z",
+  "generated_at": "2026-12-28T16:08:42.513Z",
   "total": 3,
   "signals": [
+    {
+      "id": "rss_QWdlbnQgdm9jYWwg",
+      "company": "Informatique News",
+      "signal_type": "publication",
+      "signal_title": "Agent vocal IA en PME sans DSI : ce qu’il faut vraiment brancher",
+      "signal_detail": "Décrocher, prendre rendez-vous, gérer les urgences : l’IA promet de révolutionner l’accueil téléphonique des PME. Encore faut-il en faire autre chose qu’un répondeur particulièrement bavard.\nL’article",
+      "source": "Informatique News",
+      "source_url": "https://www.informatiquenews.fr/standard-telephonique-ia-pme-agent-vocal-315475",
+      "date": "2026-12-28",
+      "relevance_score": 35,
+      "keywords_matched": [
+        "DSI"
+      ],
+      "icp_match": [
+        "DSI",
+        "Transformation",
+        "SI"
+      ]
+    },
     {
       "id": "rss_VGhhbGVzIGxhbmNl",
       "company": "Silicon.fr",
@@ -28,23 +47,6 @@
       "source": "Silicon.fr",
       "source_url": "https://www.silicon.fr/cloud-1370/cloudflare-everywhere-etend-workers-aux-datacenters-des-231251",
       "date": "2026-12-18",
-      "relevance_score": 20,
-      "keywords_matched": [],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
-    {
-      "id": "rss_TGUgcMOocmUgTm/D",
-      "company": "Informatique News",
-      "signal_type": "publication",
-      "signal_title": "Le père Noël de l’IA a-t-il les moyens de payer ses cadeaux ?",
-      "signal_detail": "Les milliards levés par OpenAI et Anthropic ont fait les gros titres de 2026. Mais c’est du côté des datacenters que se joue désormais une bonne partie de l’équation financière de l’intelligence artif",
-      "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/datacenters-ia-bce-engagements-financement-307802",
-      "date": "2026-12-24",
       "relevance_score": 20,
       "keywords_matched": [],
       "icp_match": [
