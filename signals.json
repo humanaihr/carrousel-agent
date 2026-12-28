@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-28T16:08:42.513Z",
-  "total": 3,
+  "generated_at": "2026-12-28T18:28:38.921Z",
+  "total": 4,
   "signals": [
+    {
+      "id": "rss_Q3liZXJhdHRhcXVl",
+      "company": "Informatique News",
+      "signal_type": "publication",
+      "signal_title": "Cyberattaques de Noël : pourquoi les DSI et RSSI n’ont plus le temps d’attendre",
+      "signal_detail": "À quelques jours du passage à 2027, les révélations de cyberattaques se poursuivent, de Suez à la mairie de La Ciotat, jusqu’aux clients français de Sephora. Et ce lundi 28 décembre, certains administ",
+      "source": "Informatique News",
+      "source_url": "https://www.informatiquenews.fr/cyberattaques-france-noel-suez-sephora-326775",
+      "date": "2026-12-28",
+      "relevance_score": 35,
+      "keywords_matched": [
+        "DSI"
+      ],
+      "icp_match": [
+        "DSI",
+        "Transformation",
+        "SI"
+      ]
+    },
     {
       "id": "rss_QWdlbnQgdm9jYWwg",
       "company": "Informatique News",
