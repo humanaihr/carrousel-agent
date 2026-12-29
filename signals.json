@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-29T01:41:32.602Z",
-  "total": 4,
+  "generated_at": "2026-12-29T14:50:51.552Z",
+  "total": 5,
   "signals": [
+    {
+      "id": "rss_U291dmVyYWluZXTD",
+      "company": "Informatique News",
+      "signal_type": "publication",
+      "signal_title": "Souveraineté numérique en France : dépasser l’approche binaire",
+      "signal_detail": "La souveraineté numérique n'impose pas nécessairement de choisir entre innovation « mondiale » et maîtrise européenne. Elle impose avant tout de déterminer ce que l'on veut protéger, contre quelles me",
+      "source": "Informatique News",
+      "source_url": "https://www.informatiquenews.fr/souverainete-numerique-secnumcloud-workloads-315476",
+      "date": "2026-12-29",
+      "relevance_score": 35,
+      "keywords_matched": [
+        "souveraineté numérique"
+      ],
+      "icp_match": [
+        "DSI",
+        "Transformation",
+        "SI"
+      ]
+    },
     {
       "id": "rss_Q3liZXJhdHRhcXVl",
       "company": "Informatique News",
