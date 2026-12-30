@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-30T20:38:13.324Z",
+  "generated_at": "2026-12-30T23:23:59.434Z",
   "total": 5,
   "signals": [
+    {
+      "id": "rss_Q2xvdWTigK86IGNv",
+      "company": "Informatique News",
+      "signal_type": "publication",
+      "signal_title": "Cloud : comment Bruxelles tente de reprendre la main sur AWS et Microsoft",
+      "signal_detail": "En 2026, Bruxelles a entrepris de réguler AWS et Azure, les clouds d’Amazon et de Microsoft, comme les grandes plateformes numériques. Mais une décision moins médiatisée, prise en octobre, pourrait in",
+      "source": "Informatique News",
+      "source_url": "https://www.informatiquenews.fr/microsoft-bruxelles-azure-dma-clauses-cloud-307906",
+      "date": "2026-12-29",
+      "relevance_score": 35,
+      "keywords_matched": [
+        "DSI"
+      ],
+      "icp_match": [
+        "DSI",
+        "Transformation",
+        "SI"
+      ]
+    },
     {
       "id": "rss_U291dmVyYWluZXTD",
       "company": "Informatique News",
@@ -29,25 +48,6 @@
       "signal_detail": "À quelques jours du passage à 2027, les révélations de cyberattaques se poursuivent, de Suez à la mairie de La Ciotat, jusqu’aux clients français de Sephora. Et ce lundi 28 décembre, certains administ",
       "source": "Informatique News",
       "source_url": "https://www.informatiquenews.fr/cyberattaques-france-noel-suez-sephora-326775",
-      "date": "2026-12-28",
-      "relevance_score": 35,
-      "keywords_matched": [
-        "DSI"
-      ],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
-    {
-      "id": "rss_QWdlbnQgdm9jYWwg",
-      "company": "Informatique News",
-      "signal_type": "publication",
-      "signal_title": "Agent vocal IA en PME sans DSI : ce qu’il faut vraiment brancher",
-      "signal_detail": "Décrocher, prendre rendez-vous, gérer les urgences : l’IA promet de révolutionner l’accueil téléphonique des PME. Encore faut-il en faire autre chose qu’un répondeur particulièrement bavard.\nL’article",
-      "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/standard-telephonique-ia-pme-agent-vocal-315475",
       "date": "2026-12-28",
       "relevance_score": 35,
       "keywords_matched": [
