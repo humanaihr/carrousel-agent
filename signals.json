@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-31T14:14:04.382Z",
-  "total": 3,
+  "generated_at": "2026-12-31T15:56:32.512Z",
+  "total": 4,
   "signals": [
+    {
+      "id": "rss_QXZvbnMtbm91cyB2",
+      "company": "Informatique News",
+      "signal_type": "publication",
+      "signal_title": "Avons-nous vraiment besoin de renouveler tous nos ordinateurs pour l’IA ?",
+      "signal_detail": "Les fabricants de PC ont fait du PC IA, capable d’exécuter l’intelligence artificielle en local, leur nouvel argument de renouvellement. Mais alors que le prix des composants augmente, les DSI auraien",
+      "source": "Informatique News",
+      "source_url": "https://www.informatiquenews.fr/pc-ia-local-renouveler-parc-dsi-307886",
+      "date": "2026-12-31",
+      "relevance_score": 35,
+      "keywords_matched": [
+        "DSI"
+      ],
+      "icp_match": [
+        "DSI",
+        "Transformation",
+        "SI"
+      ]
+    },
     {
       "id": "rss_Q2xvdWTigK86IGNv",
       "company": "Informatique News",
