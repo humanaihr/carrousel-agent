@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T23:23:59.434Z",
-  "total": 5,
+  "generated_at": "2026-12-31T14:14:04.382Z",
+  "total": 3,
   "signals": [
     {
       "id": "rss_Q2xvdWTigK86IGNv",
@@ -11,44 +11,6 @@
       "source": "Informatique News",
       "source_url": "https://www.informatiquenews.fr/microsoft-bruxelles-azure-dma-clauses-cloud-307906",
       "date": "2026-12-29",
-      "relevance_score": 35,
-      "keywords_matched": [
-        "DSI"
-      ],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
-    {
-      "id": "rss_U291dmVyYWluZXTD",
-      "company": "Informatique News",
-      "signal_type": "publication",
-      "signal_title": "Souveraineté numérique en France : dépasser l’approche binaire",
-      "signal_detail": "La souveraineté numérique n'impose pas nécessairement de choisir entre innovation « mondiale » et maîtrise européenne. Elle impose avant tout de déterminer ce que l'on veut protéger, contre quelles me",
-      "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/souverainete-numerique-secnumcloud-workloads-315476",
-      "date": "2026-12-29",
-      "relevance_score": 35,
-      "keywords_matched": [
-        "souveraineté numérique"
-      ],
-      "icp_match": [
-        "DSI",
-        "Transformation",
-        "SI"
-      ]
-    },
-    {
-      "id": "rss_Q3liZXJhdHRhcXVl",
-      "company": "Informatique News",
-      "signal_type": "publication",
-      "signal_title": "Cyberattaques de Noël : pourquoi les DSI et RSSI n’ont plus le temps d’attendre",
-      "signal_detail": "À quelques jours du passage à 2027, les révélations de cyberattaques se poursuivent, de Suez à la mairie de La Ciotat, jusqu’aux clients français de Sephora. Et ce lundi 28 décembre, certains administ",
-      "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/cyberattaques-france-noel-suez-sephora-326775",
-      "date": "2026-12-28",
       "relevance_score": 35,
       "keywords_matched": [
         "DSI"
