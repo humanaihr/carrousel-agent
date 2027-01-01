@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T21:47:18.924Z",
+  "generated_at": "2027-01-01T14:47:56.378Z",
   "total": 4,
   "signals": [
     {
-      "id": "rss_QXZvbnMtbm91cyB2",
+      "id": "rss_QUkgQWN0LCBOSVMy",
       "company": "Informatique News",
       "signal_type": "publication",
-      "signal_title": "Avons-nous vraiment besoin de renouveler tous nos ordinateurs pour l’IA ?",
-      "signal_detail": "Les fabricants de PC ont fait du PC IA, capable d’exécuter l’intelligence artificielle en local, leur nouvel argument de renouvellement. Mais alors que le prix des composants augmente, les DSI auraien",
+      "signal_title": "AI Act, NIS2, DORA, Data Act : les échéances numériques à ne pas manquer en 2027",
+      "signal_detail": "Les textes européens, dont l’AI Act, n’ont pas tous la même date d’application, ni les mêmes destinataires. Après une année 2026 marquée par des reports et des retards, les DSI devront surtout convert",
       "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/pc-ia-local-renouveler-parc-dsi-307886",
-      "date": "2026-12-31",
-      "relevance_score": 35,
+      "source_url": "https://www.informatiquenews.fr/ai-act-data-act-nis2-dora-echeances-2027-307881",
+      "date": "2027-01-01",
+      "relevance_score": 50,
       "keywords_matched": [
         "DSI"
       ],
@@ -22,14 +22,14 @@
       ]
     },
     {
-      "id": "rss_Q2xvdWTigK86IGNv",
+      "id": "rss_QXZvbnMtbm91cyB2",
       "company": "Informatique News",
       "signal_type": "publication",
-      "signal_title": "Cloud : comment Bruxelles tente de reprendre la main sur AWS et Microsoft",
-      "signal_detail": "En 2026, Bruxelles a entrepris de réguler AWS et Azure, les clouds d’Amazon et de Microsoft, comme les grandes plateformes numériques. Mais une décision moins médiatisée, prise en octobre, pourrait in",
+      "signal_title": "Avons-nous vraiment besoin de renouveler tous nos ordinateurs pour l’IA ?",
+      "signal_detail": "Les fabricants de PC ont fait du PC IA, capable d’exécuter l’intelligence artificielle en local, leur nouvel argument de renouvellement. Mais alors que le prix des composants augmente, les DSI auraien",
       "source": "Informatique News",
-      "source_url": "https://www.informatiquenews.fr/microsoft-bruxelles-azure-dma-clauses-cloud-307906",
-      "date": "2026-12-29",
+      "source_url": "https://www.informatiquenews.fr/pc-ia-local-renouveler-parc-dsi-307886",
+      "date": "2026-12-31",
       "relevance_score": 35,
       "keywords_matched": [
         "DSI"
